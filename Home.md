@@ -16,4 +16,4 @@ A **model** is a collection of neural networks which make decisions at the nodes
 
 A model is comprised of multiple **submodels**, one for each type of node. Submodels take the board state as input and output the probability of selecting each available move and the probability of winning from this board state. In certain cases it may instead output values which can be used to calculate probabilities of selecting moves.
 
-**board state**
+The **board state** is a snapshot of the game state. It is an array of values which is fed directly in to a submodel to produce move probabilities. It may include some or all of the information in the game state.  
